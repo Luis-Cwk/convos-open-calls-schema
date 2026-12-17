@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "residencia-ejemplo-2027",
+    "titulo": "Residencia Ejemplo 2027",
+    "resumen": "Residencia de ocho semanas de ejemplo para mostrar el esquema: estudio, alojamiento y apoyo de producción. Datos ficticios de demostración.",
+    "url": "https://example.org/residencia-ejemplo-2027",
+    "organizacion": "Centro de Ejemplo MX",
+    "pais": "México",
+    "tipo": "residencia",
+    "alcance": "internacional",
+    "fecha_cierre": "2027-04-30",
+    "moneda": "MXN",
+    "cesion_derechos": "licencia_limitada",
+    "idioma": "Inglés;Español",
+    "nota_curatorial": "Nota de ejemplo: revisa las bases antes de postular.",
+    "honorarios_artista": true,
+    "contrato_escrito": true,
+    "presupuesto_transparente": true,
+    "cubre_produccion": true,
+    "cubre_viaje_estancia": true,
+    "jurado_publico": true,
+    "accesibilidad": true,
+    "financiamiento_etico": true,
+    "requiere_visa": false,
+    "pide_titulo": false,
+    "acepta_colectivo_informal": true,
+    "virtual": false,
+    "monto_honorarios": 20000,
+    "cuota_postulacion": 0,
+    "disciplinas": [
+      "artes visuales",
+      "danza",
+      "performance"
+    ],
+    "ejes": [
+      "territorio",
+      "cuerpo",
+      "tecnología"
+    ],
+    "permanente": false
+  },
+  {
+    "slug": "beca-ejemplo-2027",
+    "titulo": "Beca Ejemplo 2027",
+    "resumen": "Beca de ejemplo para proyectos de nuevos medios con acompañamiento y publicación. Datos ficticios de demostración.",
+    "url": "https://example.org/beca-ejemplo-2027",
+    "organizacion": "Fundación Ejemplo",
+    "pais": "Argentina",
+    "tipo": "beca",
+    "alcance": "nacional",
+    "fecha_cierre": "2027-03-15",
+    "moneda": "USD",
+    "cesion_derechos": "ninguna",
+    "idioma": "Inglés",
+    "nota_curatorial": "Nota de ejemplo: cuota desconocida (-1).",
+    "honorarios_artista": true,
+    "contrato_escrito": true,
+    "presupuesto_transparente": false,
+    "cubre_produccion": true,
+    "cubre_viaje_estancia": false,
+    "jurado_publico": false,
+    "accesibilidad": false,
+    "financiamiento_etico": false,
+    "requiere_visa": false,
+    "pide_titulo": false,
+    "acepta_colectivo_informal": false,
+    "virtual": true,
+    "monto_honorarios": 5000,
+    "cuota_postulacion": -1,
+    "disciplinas": [
+      "arte digital",
+      "nuevos medios"
+    ],
+    "ejes": [
+      "medios",
+      "datos",
+      "código abierto"
+    ],
+    "permanente": false
+  }
+]

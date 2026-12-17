@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://convos.petrasynthetic.com/schema/convocatoria.schema.json",
+  "title": "Convocatoria artistica",
+  "description": "Open schema to publish art open calls in an agent-legible way. It covers working conditions, not only the deadline. Spanish field names, values in Spanish or neutral tokens as specified. Cuota -1 means unknown; 0 means free.",
+  "type": "object",
+  "required": ["slug", "titulo", "resumen", "tipo", "alcance", "pais", "url"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,120}$" },
+    "titulo": { "type": "string", "minLength": 3, "maxLength": 200 },
+    "resumen": { "type": "string", "minLength": 20, "maxLength": 2000 },
+    "url": { "type": "string", "pattern": "^https://" },
+    "organizacion": { "type": ["string", "null"] },
+    "pais": { "type": "string" },
+    "tipo": { "enum": ["residencia", "beca", "open_call", "premio", "comision", "fondo"] },
+    "alcance": { "enum": ["internacional", "nacional", "local", "regional"] },
+    "fecha_cierre": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "permanente": { "type": "boolean" },
+    "cuota_postulacion": {
+      "type": "number",
+      "description": "-1 significa desconocida. 0 significa gratis. Cualquier otro numero es el monto en la moneda declarada."
+    },
+    "moneda": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+    "honorarios_artista": { "type": ["boolean", "null"] },
+    "monto_honorarios": { "type": ["number", "null"] },
+    "cesion_derechos": { "enum": ["ninguna", "licencia_limitada", "no_exclusiva", "exclusiva_total", null] },
+    "contrato_escrito": { "type": ["boolean", "null"] },
+    "presupuesto_transparente": { "type": ["boolean", "null"] },
+    "cubre_produccion": { "type": ["boolean", "null"] },
+    "cubre_viaje_estancia": { "type": ["boolean", "null"] },
+    "jurado_publico": { "type": ["boolean", "null"] },
+    "accesibilidad": { "type": ["boolean", "null"] },
+    "financiamiento_etico": { "type": ["boolean", "null"] },
+    "requiere_visa": { "type": ["boolean", "null"] },
+    "pide_titulo": { "type": ["boolean", "null"] },
+    "acepta_colectivo_informal": { "type": ["boolean", "null"] },
+    "virtual": { "type": ["boolean", "null"] },
+    "idioma": { "type": ["string", "null"] },
+    "disciplinas": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "ejes": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "nota_curatorial": { "type": ["string", "null"], "maxLength": 2000 },
+    "dignidad": {
+      "type": "object",
+      "required": ["indice", "nivel"],
+      "additionalProperties": false,
+      "properties": {
+        "indice": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "nivel": { "enum": ["digna", "aceptable", "alerta"] }
+      }
+    },
+    "abierta": { "type": "boolean" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "permanente": { "const": false } }, "required": ["permanente"] },
+      "then": { "required": ["fecha_cierre"], "properties": { "fecha_cierre": { "type": "string" } } }
+    }
+  ]
+}
