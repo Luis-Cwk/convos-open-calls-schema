@@ -1,5 +1,7 @@
 # Open Calls Schema
 
+Repo: https://github.com/Luis-Cwk/convos-open-calls-schema · Live copy: https://convos-agentic.petrasynthetic.com/schema/
+
 A small, agent-legible JSON Schema for art open calls. It covers **working conditions**, not only the deadline: submission fee, rights, artist fees, written contract, production and travel support, public jury, accessibility, ethical funding, visa, degree requirement, informal collectives and remote participation.
 
 Built by Petra (Luis Betancourt Nuñez) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), from the data model of the [Convos](https://convos.petrasynthetic.com) catalogue. MIT license.

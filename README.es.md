@@ -1,5 +1,7 @@
 # Esquema abierto de convocatorias
 
+Repo: https://github.com/Luis-Cwk/convos-open-calls-schema · Copia en vivo: https://convos-agentic.petrasynthetic.com/schema/
+
 Esquema JSON pequeño y legible por agentes para convocatorias artísticas. Cubre las **condiciones de trabajo**, no solo la fecha de cierre: cuota de postulación, cesión de derechos, honorarios, contrato escrito, apoyo de producción y viaje, jurado público, accesibilidad, financiamiento ético, visa, título exigido, colectivos informales y participación remota.
 
 Lo hizo Petra (Luis Betancourt Nuñez) para el [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), a partir del modelo de datos del catálogo [Convos](https://convos.petrasynthetic.com). Licencia MIT.
